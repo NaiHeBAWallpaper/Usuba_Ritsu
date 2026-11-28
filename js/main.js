@@ -44,7 +44,8 @@ const subtitleLocales = {
 	Chinese: 'zh-Hans',
 	TraditionalChinese: 'zh-Hant',
 	Japanese: 'ja',
-	Korean: 'ko'
+	Korean: 'ko',
+	Thai: 'th'
 };
 
 const CHARACTER = 'CH0319';
@@ -61,21 +62,22 @@ const AUDIO_DETAIL = [
                 "すずしー……"
             ],
             English: [
-                "Aaaah...",
-                "So cooool..."
+                "Ah, ah.",
+                "So cool."
             ],
             Chinese: [
                 "啊——",
-                "真凉快——"
+                "好凉爽——"
             ],
             TraditionalChinese: [
-                "啊——",
-                "真涼快——"
+                "啊～",
+                "好涼爽……"
             ],
             Korean: [
-                "아아아...",
-                "너무 멋지네요"
-            ]
+                "아, 아-",
+                "시원해-."
+            ],
+            Thai: ["อ่า อ่า...","สดชื่นจัง"]
         }
     },
     {
@@ -85,21 +87,22 @@ const AUDIO_DETAIL = [
                 "むかーしからある地下貯水槽らしいんだけど……"
             ],
             English: [
-                "Isn't this place amazing?",
-                "I heard it's an ancient underground cistern..."
+                "Isn't this place great?",
+                "It looks like a cistern that was built a long time ago."
             ],
             Chinese: [
-                "这里，很厉害吧？",
-                "好像是很久之前就有的某个蓄水池……"
+                "这里，很壮观吧？",
+                "好像是很——久很久以前建造的地下贮水池呢。"
             ],
             TraditionalChinese: [
-                "這裡，很厲害吧？",
-                "好像是很久之前就有的某個蓄水池……"
+                "這裡，是不是很厲害？",
+                "好像是很～久以前就有的地下儲水槽……"
             ],
             Korean: [
-                "이 곳은 정말 멋지진 않나요?",
-                "고대 지하 수천이라고 들었어요"
-            ]
+                "여기, 굉장하지?",
+                "옛-날에 만들어진 지하 저수조인 것 같더라고."
+            ],
+            Thai: ["ที่นี่ยอดไปเลยใช่มั้ยล่ะ?","มันเหมือนบ่อเก็บน้ำใต้ดิน ที่สร้างตั้งแต่สมัยก่อนเลยละ"]
         }
     },
     {
@@ -109,21 +112,22 @@ const AUDIO_DETAIL = [
                 "一つ一つに彫刻されてるんだ……"
             ],
             English: [
-                "They dug a huuuuge hole and put up tons of pillars...",
-                "And every single one... has carvings on it..."
+                "They dug out the ground, placed dozens of stone pillars...",
+                "...and carved each and every one of them personally... "
             ],
             Chinese: [
-                "挖掘了巨大的洞穴，然后立起一根根柱子……",
-                "一个一个的雕刻成现在的样子……"
+                "在地下挖出这么大的空间，还竖起了好几十根石柱……",
+                "每根柱子上都雕刻了花纹……"
             ],
             TraditionalChinese: [
-                "挖掘了巨大的洞穴，然後立起一根根柱子……",
-                "一個一個的雕刻成現在的樣子……"
+                "挖了很大的洞，又立了好多柱子……",
+                "每根上面還都有雕刻……"
             ],
             Korean: [
-                "그들은 큰 구멍을 파고 수많은 기둥을 쌓았습니다.",
-                "그리고 각각의 조각은..."
-            ]
+                "땅속을 파내고, 수십 개의 돌기둥을 세우고…….",
+                "기둥 하나하나마다 조각을 해 두었어……. "
+            ],
+            Thai: ["ขุดลงไปในดิน ตั้งเสาหินหลายสิบต้น...","แล้วก็แกะสลักเสา ไว้ทุกต้นเลยละ... "]
         }
     },
     {
@@ -133,21 +137,22 @@ const AUDIO_DETAIL = [
                 "どうしても先生に見せたかったんだ。"
             ],
             English: [
-                "...It's beautiful, isn't it?",
-                "I just really, really wanted to show you."
+                "Isn't it beautiful?",
+                "I really wanted to show this to you, Sensei."
             ],
             Chinese: [
-                "……很漂亮吧？",
-                "无论如何也想让老师看看这里。"
+                "很美吧？",
+                "所以无论如何都想带老师来看看呢。"
             ],
             TraditionalChinese: [
                 "……很漂亮吧？",
-                "無論如何也想讓老師看看這裡。"
+                "我實在很想讓老師看看。"
             ],
             Korean: [
-                "...아름다운데?",
-                "정말 보여드리고 싶었어요"
-            ]
+                "아름답지?",
+                "어떻게든 선생님한테 보여주고 싶었어."
+            ],
+            Thai: ["สวยใช่มั้ยล่ะ?","ฉันอยากให้คุณครู ได้มาเห็นน่ะ"]
         }
     },
     {
@@ -157,21 +162,22 @@ const AUDIO_DETAIL = [
                 "ボクと同じ景色、見ようよ。"
             ],
             English: [
-                "Hey, come over here.",
-                "Let's see the exact same view together."
+                "Come over here.",
+                "We should enjoy this scenery together."
             ],
             Chinese: [
-                "呐，到这里来。",
-                "老师来和我看同样的风景吧。"
+                "来，过来嘛。",
+                "来一起欣赏，我这里的景色吧。"
             ],
             TraditionalChinese: [
-                "吶，到這裡來。",
-                "老師來和我看同樣的風景吧。"
+                "來，過來這邊。",
+                "一起欣賞跟我相同的景色吧。"
             ],
             Korean: [
-                "이리 와",
-                "같은 시야를 함께 볼까요?"
-            ]
+                "자, 여기로 와.",
+                "내가 있는 곳의 풍경, 같이 보자."
+            ],
+            Thai: ["เอาละ มาตรงนี้สิ","มาดูวิวทิวทัศน์ จากที่ที่ฉันอยู่กัน"]
         }
     }
 ];
@@ -283,7 +289,7 @@ function playVoiceline() {
 			track.play().catch(finish);
 
 			if (dialogBox) {
-				textbox.textContent = dialog[window.selectedLanguage][index];
+				textbox.textContent = getSubtitleText(dialog, window.selectedLanguage, index);
 				textbox.style.opacity = 1;
 			}
 		},
@@ -452,6 +458,16 @@ function setMouse(event) {
 	return { x: ax - canvas.width * positionX, y: ay - canvas.height * positionY };
 }
 
+function getSubtitleText(dialog, language, index) {
+	let text = dialog?.[language]?.[index];
+	if (text == null && language === 'Thai') {
+		language = 'English';
+		text = dialog?.[language]?.[index];
+	}
+	textbox.lang = subtitleLocales[language];
+	return text ?? "";
+}
+
 function updateSubtitleLanguage() {
 	let language = subtitleLanguagePreference;
 	if (language === 'auto') {
@@ -465,6 +481,8 @@ function updateSubtitleLanguage() {
 			language = 'Japanese';
 		} else if (primary === 'ko' || primary === 'korean' || primary === 'koreana') {
 			language = 'Korean';
+		} else if (primary === 'th' || primary === 'thai') {
+			language = 'Thai';
 		} else {
 			language = 'English';
 		}
@@ -474,7 +492,7 @@ function updateSubtitleLanguage() {
 	window.selectedLanguage = language;
 	textbox.lang = subtitleLocales[language];
 	const clip = currentTracks.at(-1);
-	if (dialogBox && clip) textbox.textContent = clip.dialog[language][clip.index];
+	if (dialogBox && clip) textbox.textContent = getSubtitleText(clip.dialog, language, clip.index);
 }
 
 function init() {
