@@ -1,3 +1,5 @@
+![Usuba Ritsu wallpaper preview](assets/loading.jpg)
+
 # Usuba Ritsu
 
 A Blue Archive web wallpaper for Wallpaper Engine.
